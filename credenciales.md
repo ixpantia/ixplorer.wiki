@@ -1,4 +1,4 @@
-ixplorer gestión credenciales
+Gestión credenciales
 ================
 ixpantia
 2022-09-05
@@ -40,7 +40,7 @@ ixplorer en internet y copiar el url.
 Como ejemplo, la credencial url del ixplorer de la imagen abajo mostrada
 sería:
 
--   https:://prueba.ixpantia.com
+-   https://prueba.ixpantia.com
 
 ![](img/credential_url.png)
 
@@ -78,7 +78,7 @@ tendríamos por nombre a la usuaria **sasha**
 
 El gadget actualmente cuenta con 6 espacios totales para llenar. La
 primera vez que usted accesa el gadget mediante el addin en Addins o la
-función add_token(), este se despliega unicamente preguntando por el url
+función add_token(), este se despliega únicamente preguntando por el url
 de su entorno ixplorer. En caso de que se detecte que no hay
 credenciales previamente ingresadas para su entorno, se desplegaran los
 siguientes espacios preguntado por su token, nombre de usuario, nombre y
@@ -99,7 +99,7 @@ la imagen de abajo.
 
 Una vez que el gadget de autentificación se cierre es probable que se le
 pida ingresar una contraseña. Este contraseña puede ser requerida para
-su instancia la proxima vez que usted utilice alguna función de
+su instancia la próxima vez que usted utilice alguna función de
 ixplorer, por lo que se recomienda almacenarla debidamente en un gestor
 de contraseñas de su computadora. Este paso es especialmente importante
 para quienes utilizan un computador compartido.
@@ -107,4 +107,4 @@ para quienes utilizan un computador compartido.
 Si su intención no es guardar las credenciales permanentemente en la
 computadora siempre puede eliminarlas una vez que su sesión de trabajo
 haya terminado. Para esto se utiliza la funcion elminar_credenciales o
-bien delete_credentials()
+bien delete_credentials().
